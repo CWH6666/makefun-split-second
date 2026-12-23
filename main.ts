@@ -66,4 +66,4 @@ const dossier = [
 ].join("\n");
 writeFileSync(join(outDir, "entry.txt"), dossier + "\n", "utf8");
 console.log(dossier);
-console.log("SPLIT SECOND ready: grid, items, lap counter, finish, dossier.json and 4 screenshots verified.");
+console.log("SPLIT SECOND ready: lane 07 grid, trophy items, lap counter, ribbon finish, dossier and 4 screenshots verified.");
